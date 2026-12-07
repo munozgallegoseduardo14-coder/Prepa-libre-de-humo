@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CETIS 128 - Libre de Humo y Vapeo</title>
+<style>
+body{background:#eaf4ff;color:#18324a;font-family:Arial;margin:20px;line-height:1.5}
+header,footer{background:#164e78;color:#fff;padding:15px;text-align:center;border-radius:10px}
+nav{background:#c9e2f5;padding:10px;border-radius:10px;text-align:center}
+nav a{color:#123d5c;font-weight:bold;margin:0 8px;text-decoration:none}
+section{background:#fff;border:2px solid #8bbce0;border-radius:10px;padding:15px;margin:15px 0}
+h2{color:#176b9b}
+input,select,textarea,button{display:block;margin:8px 0;padding:10px;width:100%;max-width:400px;box-sizing:border-box}
+button{background:#176b9b;color:#fff;border:none;border-radius:6px;cursor:pointer;font-weight:bold}
+.volver{color:#145a83;font-weight:bold}
+footer .volver{color:#fff}
+img{width:100%;max-width:450px;height:260px;object-fit:cover;display:block;margin:10px auto;border-radius:10px;border:2px solid #8bbce0;background:#ddd}
+video{width:100%;max-width:560px;height:315px;display:block;margin:10px auto;border-radius:10px;background:#000}
+.marcos{display:flex;gap:10px}
+.marcos iframe{width:50%;height:220px;border:2px solid #164e78}
+@keyframes mover{0%{transform:translateX(0);background:#c0392b}50%{transform:translateX(60px);background:#176b9b}100%{transform:translateX(0);background:#c0392b}}
+.animada{width:200px;padding:12px;color:#fff;text-align:center;font-weight:bold;border-radius:10px;animation:mover 3s infinite}
+.menu-h{background:#164e78;padding:8px;text-align:center;border-radius:8px}
+.menu-h a{color:#fff;margin:0 10px;font-weight:bold;text-decoration:none}
+.menu-v{background:#c9e2f5;padding:10px;width:180px;border-radius:8px}
+.menu-v a{display:block;color:#123d5c;font-weight:bold;margin:8px 0;text-decoration:none}
+.circulo{width:180px;height:180px;object-fit:cover;clip-path:circle(50%)}
+.rombo{width:180px;height:180px;object-fit:cover;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.galeria{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.galeria img{width:180px;height:130px;margin:0}
+.btn-t{background:#176b9b;color:#fff;padding:10px;border:none;border-radius:8px;cursor:pointer;transition:background .5s;width:260px}
+.btn-t:hover{background:#c0392b}
+.transf{width:180px;height:130px;object-fit:cover;transition:.5s}
+.transf:hover{transform:rotate(8deg) scale(1.1);opacity:.6}
+.zona{background:#e8f8e8;border:2px solid #2e9e4f}
+.btn-ver{background:#2e9e4f}
+.btn-borrar{background:#c0392b}
+@media(max-width:600px){body{margin:10px}.marcos{flex-direction:column}.marcos iframe{width:100%}nav a{display:block;margin:6px}.galeria img{width:45%}}
+</style>
+</head>
+<body>
+
+<header id="inicio">
+<marquee>¡CETIS 128 LIBRE DE CIGARROS Y CIGARROS ELECTRÓNICOS!</marquee>
+<h1>CETIS 128 - NOGALES, SONORA</h1>
+<h2>MUÑOZ GALLEGOS EDUARDO - 5-B PROGRAMACIÓN MATUTINO</h2>
+<p>4 de diciembre de 2026</p>
+</header>
+
+<!-- ANCLAJE - MENU QUE SALTA A CADA PARTE -->
+<nav>
+<a href="#prohibicion">Prohibición</a>
+<a href="#riesgos">Riesgos</a>
+<a href="#marcos">Marcos</a>
+<a href="#video">Video</a>
+<a href="#animacion">Animación CSS</a>
+<a href="#menu">Menú V-H</a>
+<a href="#mascaras">Máscaras</a>
+<a href="#galeria">Galería</a>
+<a href="#transicion">Transición</a>
+<a href="#transf">Transf-Opac</a>
+<a href="#formulario">Formulario</a>
+<a href="#registrados">📋 Ver Registrados</a>
+</nav>
+
+<audio controls><source src="Mensaje.mp3.m4a" type="audio/mp4"></audio>
+
+<main>
+<section id="prohibicion"><h2>Prohibición en el CETIS 128</h2><p>En el CETIS 128 está prohibido fumar cigarros y usar vapeadores dentro del plantel.</p><img src="https://images.pexels.com/photos/12460103/pexels-photo-12460103.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Prohibido fumar"><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></section>
+
+<section id="riesgos"><h2>Riesgos del cigarro y el vape</h2><ul><li><b>Cigarro:</b> Más de 7,000 químicos, muchos causan cáncer.</li><li><b>Vape:</b> Tiene nicotina, causa adicción y afecta el cerebro, memoria y concentración.</li><li><b>Humo de segunda mano:</b> Aunque tú no fumes, si estás cerca también te afecta.</li></ul><img src="https://images.pexels.com/photos/1005486/pexels-photo-1005486.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Vape"><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></section>
+
+<section id="marcos"><h2>MARCOS - Noticias y Datos</h2><div class="marcos"><iframe src="https://eldiariodesonora.com.mx/buscan-dar-certeza-juridica-sobre-propiedad-del-terreno-al-cetis-128" title="Noticia"></iframe><iframe src="https://es.wikipedia.org/wiki/Cigarrillo_electr%C3%B3nico" title="Vape"></iframe></div><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></section>
+
+<section id="video"><h2>VIDEO - Se ve aquí mismo</h2><video controls><source src="video.mp4" type="video/mp4"><source src="https://nemdigitalstorage.blob.core.windows.net/nem-main/archivos/2025/09/29/WEBINAR_Tabaco_Te_Afecta_a_Ti_y_a_Todos_SD_12.mp4" type="video/mp4"></video><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<section id="animacion"><h2>ANIMACIÓN CSS - Di NO al Vape</h2><div class="animada">¡DI NO AL VAPE! 🚭</div><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<section id="menu"><h2>MENÚ V-H</h2><p><b>Horizontal:</b></p><div class="menu-h"><a href="#inicio">Inicio</a><a href="#riesgos">Riesgos</a><a href="#galeria">Galería</a><a href="#formulario">Formulario</a></div><br><p><b>Vertical:</b></p><div class="menu-v"><a href="#inicio">► Inicio</a><a href="#riesgos">► Riesgos</a><a href="#galeria">► Galería</a><a href="#formulario">► Formulario</a></div><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<section id="mascaras"><h2>MÁSCARAS - Fotos con forma</h2><img class="circulo" src="https://images.pexels.com/photos/1005486/pexels-photo-1005486.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vape circulo"><p style="text-align:center">Círculo - Vape</p><img class="rombo" src="https://images.pexels.com/photos/2827798/pexels-photo-2827798.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Cigarro rombo"><p style="text-align:center">Rombo - Cigarro</p><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<!-- GALERIA DE IMAGENES -->
+<section id="galeria"><h2>GALERÍA DE IMÁGENES - Anti-Vape</h2><p>6 fotos juntas del tema:</p><div class="galeria"><img src="https://images.pexels.com/photos/12460103/pexels-photo-12460103.jpeg?auto=compress&cs=tinysrgb&w=400" alt="1"><img src="https://images.pexels.com/photos/1005486/pexels-photo-1005486.jpeg?auto=compress&cs=tinysrgb&w=400" alt="2"><img src="https://images.pexels.com/photos/2827798/pexels-photo-2827798.jpeg?auto=compress&cs=tinysrgb&w=400" alt="3"><img src="https://images.pexels.com/photos/3545426/pexels-photo-3545426.jpeg?auto=compress&cs=tinysrgb&w=400" alt="4"><img src="https://images.pexels.com/photos/1906007/pexels-photo-1906007.jpeg?auto=compress&cs=tinysrgb&w=400" alt="5"><img src="https://images.pexels.com/photos/5036267/pexels-photo-5036267.jpeg?auto=compress&cs=tinysrgb&w=400" alt="6"></div><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></section>
+
+<!-- TRANSICION -->
+<section id="transicion"><h2>TRANSICIÓN</h2><p>Pasa el mouse por el botón y mira como cambia de color POCO A POCO. Eso es la transición.</p><button class="btn-t">Pasa el mouse - ¡Di NO al cigarro!</button><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<!-- TRANSF - OPAC = TRANSPARENCIA Y OPACIDAD -->
+<section id="transf"><h2>TRANSFORMACIÓN + TRANSPARENCIA Y OPACIDAD</h2><p>Pasa el mouse por la foto: GIRA, se hace MÁS GRANDE y se hace TRANSPARENTE. Eso es Opacidad = opacity: 0.6</p><img class="transf" src="https://images.pexels.com/photos/1005486/pexels-photo-1005486.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vape"><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<!-- RESPONSIVA -->
+<section id="responsiva"><h2>RESPONSIVA</h2><p>Esta página se adapta sola a celular, tablet o computadora. Abre la página en tu celular y verás que todo se acomoda. Eso es por el @media del CSS.</p><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<!-- FORMULARIO -->
+<section id="formulario"><h2>FORMULARIO - Tu Propuesta</h2><form id="miForm"><label>Nombre:</label><input type="text" id="nombre" placeholder="Tu nombre" required><label>Grupo:</label><input type="text" id="grupo" placeholder="Ejemplo: 5-B" required><label>¿Qué propones para un CETIS 128 libre de humo?</label><textarea id="propuesta" rows="4" placeholder="Escribe tu propuesta" required></textarea><button type="submit">Enviar y Guardar</button></form><p id="mensajeGuardado" style="color:green;font-weight:bold"></p><a href="#registrados"><button type="button" class="btn-ver">📋 VER LO QUE SE GUARDÓ / ENTRAR A ZONA DE REGISTRADOS</button></a><p id="textoExiste" style="font-weight:bold;color:#1a7a33"></p><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></section>
+
+<section id="encuesta"><h2>Encuesta escolar</h2><form id="miEncuesta"><label>¿Te parece importante informar sobre los riesgos?</label><select id="informacion" required><option value="">Selecciona</option><option value="Sí">Sí</option><option value="No">No</option><option value="No estoy seguro/a">No estoy seguro/a</option></select><label>¿Qué actividad ayudaría?</label><input type="text" id="actividad" placeholder="Ejemplo: cartel, plática" required><button type="submit">Enviar respuesta</button></form><p id="mensajeEncuesta" style="color:green;font-weight:bold"></p><a href="#registrados"><button type="button" class="btn-ver">📋 VER RESPUESTAS GUARDADAS</button></a><a class="volver" href="#inicio">↑ Volver</a></section>
+
+<!-- ZONA DE REGISTRADOS -->
+<section id="registrados" class="zona"><h2>📋 Zona de Registrados / Guardados</h2><p>Aquí se ven todos los que ya se registraron. Si ya hay uno, aquí aparece.</p><p id="contador" style="font-weight:bold"></p><label>Buscar por nombre o grupo:</label><input type="text" id="buscar" placeholder="Ejemplo: Eduardo o 5-B"><button type="button" onclick="mostrarZona()">🔍 Buscar / Actualizar</button><h3>Propuestas guardadas:</h3><div id="zonaPropuestas"></div><h3>Encuestas guardadas:</h3><div id="zonaEncuesta"></div><button type="button" class="btn-borrar" onclick="borrarTodo()">🗑️ Borrar todos</button><a class="volver" href="#inicio">↑ Volver</a></section>
+</main>
+
+<footer><p>CETIS 128 - Elige cuidarte.</p><a class="volver" href="#inicio">↑ Volver - ANCLAJE</a></footer>
+
+<script>
+let respuestas = JSON.parse(localStorage.getItem("respuestasCETIS128")) || [];
+let encuesta = JSON.parse(localStorage.getItem("encuestaCETIS128")) || [];
+function mostrarRespuestas(){let t=document.getElementById("textoExiste");t.textContent=respuestas.length>0?"✅ Ya tienes "+respuestas.length+" registro(s) guardado(s). Dale al botón verde para verlos.":"Todavía no hay registros. Escribe el primero."}
+function mostrarZona(){let f=document.getElementById("buscar").value.toLowerCase();document.getElementById("contador").textContent="Total: "+respuestas.length+" propuesta(s) y "+encuesta.length+" encuesta(s)";let zp=document.getElementById("zonaPropuestas");zp.innerHTML="";if(respuestas.length===0){zp.innerHTML="<p>⚠️ Aún no hay propuestas.</p>"}else{respuestas.forEach((r,i)=>{if(f===""||r.nombre.toLowerCase().includes(f)||r.grupo.toLowerCase().includes(f)){let d=document.createElement("div");d.style="background:#fff;border:1px solid #8bbce0;border-radius:8px;padding:10px;margin:8px 0";d.innerHTML="<b>#"+(i+1)+" - "+r.nombre+" ("+r.grupo+")</b><br>"+r.propuesta;zp.appendChild(d)}})}let ze=document.getElementById("zonaEncuesta");ze.innerHTML="";if(encuesta.length===0){ze.innerHTML="<p>⚠️ Aún no hay encuestas.</p>"}else{encuesta.forEach((r,i)=>{let d=document.createElement("div");d.style="background:#fff;border:1px solid #8bbce0;border-radius:8px;padding:10px;margin:8px 0";d.innerHTML="<b>Encuesta #"+(i+1)+"</b><br>Informar: "+r.info+"<br>Actividad: "+r.actividad;ze.appendChild(d)})}}
+function borrarTodo(){if(confirm("¿Borrar todos?")){localStorage.removeItem("respuestasCETIS128");localStorage.removeItem("encuestaCETIS128");respuestas=[];encuesta=[];mostrarRespuestas();mostrarZona()}}
+mostrarRespuestas();mostrarZona();
+document.getElementById("miForm").addEventListener("submit",function(e){e.preventDefault();let n={nombre:document.getElementById("nombre").value,grupo:document.getElementById("grupo").value,propuesta:document.getElementById("propuesta").value};respuestas.push(n);localStorage.setItem("respuestasCETIS128",JSON.stringify(respuestas));document.getElementById("mensajeGuardado").textContent="✅ ¡Gracias "+n.nombre+"! Se guardó. Ya lo puedes ver abajo.";mostrarRespuestas();mostrarZona();this.reset();window.location.href="#registrados"});
+document.getElementById("miEncuesta").addEventListener("submit",function(e){e.preventDefault();let n={info:document.getElementById("informacion").value,actividad:document.getElementById("actividad").value};encuesta.push(n);localStorage.setItem("encuestaCETIS128",JSON.stringify(encuesta));document.getElementById("mensajeEncuesta").textContent="✅ ¡Gracias! Se guardó.";mostrarZona();this.reset();window.location.href="#registrados"});
+document.getElementById("buscar").addEventListener("input",mostrarZona);
+</script>
+</body>
+</html>
